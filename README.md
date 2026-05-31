@@ -1,32 +1,43 @@
 # AI Network Engineer
 
-Generate Cisco BGP configurations automatically.
-
-Features:
-
-- BGP Generator
-- Route Map Generator
-- Prefix List Generator
-- AI Network Assistant
-# AI Network Engineer
-
-Network Automation Tools for Cisco Engineers.
+AI-powered network automation tools for Cisco and CCNP engineers.
 
 ## Features
 
-- BGP Config Generator
+- BGP Configuration Generator
+- BGP Best Path Analyzer
 - Route Map Generator (Planned)
 - Prefix List Generator (Planned)
-- BGP Best Path Analyzer (Planned)
+- AI Network Assistant (Planned)
 
-## Installation
+## Tech Stack
 
-pip install -r requirements.txt
+- Python
+- FastAPI
+- GitHub Actions
+- Docker (Planned)
 
-## Run
+## API Example
 
-uvicorn app:app --reload
-
-## API
+### Generate BGP Config
 
 GET /bgp
+
+Example:
+
+router bgp 65001
+ neighbor 10.1.1.1 remote-as 65002
+
+### Analyze Best Path
+
+GET /bestpath
+
+Example:
+
+Weight=100
+LocalPref=200
+AS_PATH=3
+
+## Demo
+
+![Swagger](images/swagger.png)
