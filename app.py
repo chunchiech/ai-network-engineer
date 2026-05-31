@@ -22,3 +22,17 @@ router bgp {local_as}
     return {
         "config": config
     }
+@app.get("/bestpath")
+def bestpath(
+    weight:int,
+    localpref:int,
+    aspath:int
+):
+    return {
+        "selected": True,
+        "reason": [
+            f"Weight={weight}",
+            f"LocalPref={localpref}",
+            f"AS Path={aspath}"
+        ]
+    }
