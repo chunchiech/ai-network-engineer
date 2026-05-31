@@ -36,3 +36,15 @@ def bestpath(
             f"AS Path={aspath}"
         ]
     }
+@app.get("/bestpath")
+def bestpath(
+    weight: int,
+    localpref: int,
+    aspath: int
+):
+    return {
+        "weight": weight,
+        "localpref": localpref,
+        "aspath": aspath,
+        "winner": "Path Selected"
+    }
